@@ -1,0 +1,5 @@
+project_id = "still-bright-hope"
+
+[functions.podcast-feed]
+verify_jwt = false
+entrypoint = "./functions/podcast-feed/index.js"
